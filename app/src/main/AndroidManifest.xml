@@ -11,7 +11,7 @@
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.jarvis.assistant.MainActivity"
             android:exported="true">
 
             <intent-filter>
@@ -22,4 +22,5 @@
         </activity>
 
     </application>
+
 </manifest>
